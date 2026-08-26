@@ -1,6 +1,9 @@
 import re
+import sys
 
 import pandas as pd
+
+sys.path.append('src')
 
 from skills import KNOWN_SKILLS
 
