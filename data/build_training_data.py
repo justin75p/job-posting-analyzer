@@ -33,3 +33,9 @@ def build_training_data(df):
     Returns:
         list: [(description, {"entities": [(start, end, "SKILL"), ...]}), ...]
     """
+    training_data = []
+    for _, job in df.iterrows():
+        description = job['description']
+        text, matches = annotate_text(description)
+        training_data.append((text, {"entities": matches}))
+    return training_data
