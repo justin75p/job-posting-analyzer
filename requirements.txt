@@ -1,4 +1,6 @@
 spacy
 pandas
 pytest
-pypdf   
+pypdf
+groq
+python-dotenv
